@@ -1,0 +1,33 @@
+/* Header.scss */
+.dashboard-header {
+  background-color: #001f3f; /* Dark blue color */
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 75%; /* Span 3/4 of the page */
+  margin: 0 auto; /* Center the header */
+  position: fixed; /* Fix the header to the top */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; /* Ensure it stays above other elements */
+  border-radius: 6px;
+}
+
+.dashboard-header h1 {
+  font-size: 1.5rem; /* Smaller welcome text */
+  margin: 0;
+}
+.dashboard-header h4 {
+  font-size: 15px; /* Smaller welcome text */
+  margin: 0;
+  font-weight: 500
+}
+
+.dashboard-header .app-title {
+  font-size: 2rem;
+  text-align: center;
+  flex-grow: 1;
+}

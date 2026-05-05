@@ -1,0 +1,43 @@
+/* Sidebar.scss */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 80px; /* Adjusted to not overlap with the header */
+  left: 0;
+  width: 160px; /* Reduced width */
+  height: 75%;
+  background-color: #001f3f; /* Dark blue color */
+  color: white;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  margin-top:40px;
+  border-radius: 6px;
+}
+
+.sidebar ul {
+  display: flex;
+  flex-direction: column;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin: 15px 0;
+  border-bottom: 1px solid white; /* Bottom border between elements */
+  padding-bottom: 10px;
+  font-weight: normal; /* Ensure list items are not bold */
+  font-size: 10px; /* Ensure smaller font size */
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.sidebar a:hover {
+  text-decoration: underline;
+  color: #00bfff; /* Hover color */
+}

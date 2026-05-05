@@ -1,0 +1,23 @@
+/* Dashboard.scss */
+.dashboard-header {
+  background-color: #001f3f; /* Dark blue color */
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.dashboard-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.dashboard-content {
+  margin-top: 20px;
+}
+
+.dashboard-main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
